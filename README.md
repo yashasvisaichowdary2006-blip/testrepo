@@ -15,5 +15,4 @@ This project contains five files.
 2. style.css
 3. script.js
 4. about.html
-5. README.md"# new" 
-"# new" 
+5. README.md
